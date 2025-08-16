@@ -18,16 +18,22 @@
 | dot      | graphviz               | graphviz is a package that turns text description into graph. |
 |          |                        |  dot is the language of the description.                  |
 | icarus   | free verilog simulator | reads verilog sources and can run simulations |
+| | executable is iverilog | iverilog -g2012 -o tb.vvp <files> |
 | gtkwave  | free waves viewer      | reads VCD files (produced by icarus and all other simulators |
 |          |                        | and display graphic waves. works in Linux,Mac and Windows |
-| **NEXT** |  **STAGE**          |                                                           |
-| regfile.py| regfile generator     | my tool (so free): text to verilog of register file       |
+| dinotrace|  free waves viewer     | older and different |
+| **MORE** |  **ADVANCED**          |                                                           |
+| regfile.py| regfile generator     | my tool (thus free): text to verilog of register file       |
 | efinix   |  simple FPGA envir     |   simple to get hang of it.                               |
 | altera   |  heavy load FPGA envir  |  by Intel                                                |
-| xilinx   |  heavy load FPGA envir  |  by somebody else                                         |
+| xilinx/ vivado |  heavy load FPGA envir  |  by AMD                                      |
 | vcd_python3 | python scans VCD file | helps debug test runs.                                  |
 | genver.py | macro preprocessor    | verilog code spiced with python directives, expands to legal verilog |
-|          |                        |                                                           |
+| **MORE++** |  **ADVANCED**          |                                                           |
+| yosys    | synthesys rtl to glv   |  yosys can translate RTL (no SV though) to gatelevel. no timing. |
+| openRoad | Place & Route.         | requires some tinkering to install and run.               |
+| openSTA  | static timing.         | Pretty good static timing engine. Reads Liberty files for libraries |
+| Klayout  | polygon layout tool    | can turn DEF (P&R result) into GDSII.                     |
 |          |                        |                                                           |
 |----------|------------------------|-----------------------------------------------|
 
@@ -37,3 +43,8 @@
                 disadvantage:  takes more bytes than Synopsys/Cadence/Mentor propriatry formats/
                 advantage: scripts can scan and extract usefull info.
 3. best to work in Linux. all design teams work on Linux.  Built-in everything. Fedora or Ubuntu. 
+4. to start best install iverilog and gtkwave.  From there You can design chips/
+5. Yosys can turn RTL (old style only) to GateLevel. openSTA may produce timing report. openRoad can do place and route. 
+   klayout can turn P&R result (DEF file) to GDSII ready for tapeout.
+6. Skywater 130 process is available as PDK files (all library views) and actually good for tapeout.
+

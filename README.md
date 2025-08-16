@@ -1,16 +1,17 @@
 # vlsimentor
 mentoring attempt at VLSI / Verilog / RTL / Fpga stuffs.
+How i design VLSI.
 
 # Welcome to repository of knowledge transfer.
 **My knowledge. Transfers to You.** 
 **This is in attempt to build  such thing. Please ask questions and serve comments.**
 
-The assignments here assume basic knowledge of verilog RTL. 
+Important part of this repo are assignments. An assignment is verilog rtl exersize. The assignments here assume basic knowledge of verilog RTL. 
 (RTL = register transfer level, aka synthesizable verilog).
 (GLV = gate level verilog. aka netlist).
 for excelent tutorials on basics: goto **https://hdlbits.01xz.net/wiki/Problem_sets**
 
-This repository is updated. do **"git pull"** !
+This repository is updated frequently. do **"git pull"** !
 
 ## Files
 
