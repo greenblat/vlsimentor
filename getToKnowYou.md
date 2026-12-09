@@ -120,11 +120,13 @@ Tools i like to use that i maintain.
 1. CAN-FD CAN-XL
 2. LIN
 3. SPMI
+4. SWI3S
 
 ## Encryption / Signatures
  - AES
  - tripple DES
  - XTEA
+ - SHA256
 
 
 
